@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "vuepress": "^1.9.10",
+    "markdown-it-emoji": "^2.0.2",
+    "@vuepress/theme-default": "^1.9.10",
+    "strip-ansi": "^6.0.1"
+  },
+  "name": "myweb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs:dev": "vuepress dev docs",
+    "docs:build": "vuepress build docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
